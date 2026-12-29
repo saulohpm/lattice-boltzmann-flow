@@ -100,6 +100,5 @@ https://medium.com/swlh/create-your-own-lattice-boltzmann-simulation-with-python
 
 ## License
 
-Original code by Philip Mocz (2020). Modifications started in 2026 by Saulo <surname>.
-
+Original code by Philip Mocz (2020). Modifications started in 2026 by saulohpm.
 This project is distributed under the GNU GPL v3.0. See the [LICENSE](LICENSE) file for details.
