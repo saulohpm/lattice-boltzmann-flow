@@ -1,3 +1,9 @@
+# Lattice Boltzmann flow simulation
+# Original code: Copyright (C) Philip Mocz (2020)
+# https://github.com/pmocz/latticeboltzmann-python
+# Modified by saulohpm in 2026-2027: refactored for reuse.
+# Licensed under the GNU GPL v3.0. See LICENSE. No warranty.
+
 import matplotlib.pyplot as plt
 import numpy as np
 
